@@ -1,0 +1,22 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+venv/
+.venv/
+env/
+fastapienv/
+
+# Environment Variables (Sensitive data)
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE settings (Optional but recommended)
+.idea/
+.vscode/
+ToDoApp/.idea
